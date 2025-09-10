@@ -1,0 +1,81 @@
+================= System Health Check - Wed Sep 10 10:08:21 UTC 2025 =================
+System Date and Time: Wed Sep 10 10:08:21 UTC 2025
+Uptime:
+ 10:08:21 up 13 min,  1 user,  load average: 0.06, 0.06, 0.01
+CPU Load:
+ 0.06, 0.06, 0.01
+Memory Usage (MB):
+               total        used        free      shared  buff/cache   available
+Mem:            3832         523        3196           3         249        3308
+Swap:           1024           0        1024
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G   85G  153G  36% /usr/lib/wsl/drivers
+/dev/sdd       1007G  4.3G  952G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  820K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             238G   85G  153G  36% /mnt/c
+snapfuse        330M  330M     0 100% /snap/code/205
+snapfuse         64M   64M     0 100% /snap/core20/2599
+snapfuse         51M   51M     0 100% /snap/snapd/25202
+tmpfs           1.9G   16K  1.9G   1% /run/user/1000
+Top 5 Memory-Consuming Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         285  0.1  1.9 2285756 76328 ?       Ssl  09:54   0:00 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root         237  0.3  1.1 2097808 46464 ?       Ssl  09:54   0:02 /usr/bin/containerd
+root         197  0.1  0.9 2218808 37436 ?       Ssl  09:54   0:00 /usr/lib/snapd/snapd
+root         240  0.0  0.5 107012 22144 ?        Ssl  09:54   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          42  0.1  0.4  66836 18936 ?        S<s  09:54   0:00 /usr/lib/systemd/systemd-journald
+Service Status:
+ssh: Not Running
+nginx: Not Running
+=================================================================
+
+print the system date and time
+Wed Sep 10 10:32:43 UTC 2025
+print the uptime
+up 39 minutes
+print the CPU load
+ 0.00, 0.02, 0.00
+print the memory usage
+               total        used        free      shared  buff/cache   available
+Mem:            3832         522        3155           3         292        3309
+Swap:           1024           0        1024
+print the disk usage
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G   85G  153G  36% /usr/lib/wsl/drivers
+/dev/sdd       1007G  4.3G  952G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  820K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             238G   85G  153G  36% /mnt/c
+snapfuse        330M  330M     0 100% /snap/code/205
+snapfuse         64M   64M     0 100% /snap/core20/2599
+snapfuse         51M   51M     0 100% /snap/snapd/25202
+tmpfs           1.9G   16K  1.9G   1% /run/user/1000
+print top 5 memory consuming processes
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         285  0.0  1.9 2285756 76456 ?       Ssl  09:53   0:01 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root         237  0.3  1.1 2097808 46464 ?       Ssl  09:53   0:08 /usr/bin/containerd
+root         197  0.0  0.9 2218808 37436 ?       Ssl  09:53   0:01 /usr/lib/snapd/snapd
+root         240  0.0  0.5 107012 22144 ?        Ssl  09:53   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          42  0.0  0.3  66836 15236 ?        S<s  09:53   0:01 /usr/lib/systemd/systemd-journald
+check nginx status
+nginx is not working
+check ssh status
+ssh is not working
